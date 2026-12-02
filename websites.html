@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Websites — Ovasys</title>
+  <meta name="description" content="Custom websites and website migration. Answer a few quick questions and get a recommended path, a price range and a timeline." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Glegoo:wght@400;700&family=Unbounded:wght@300;400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="Images/Logo/SVGs/I_White.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" href="Images/Logo/SVGs/I_Blue.svg"  type="image/svg+xml" media="(prefers-color-scheme: light)" />
+  <link rel="stylesheet" href="design-system.css" />
+  <link rel="stylesheet" href="event-kit.css" />
+</head>
+<body>
+
+  <!-- ─── NAV ──────────────────────────────────────────────── -->
+  <nav>
+    <div class="wrap">
+      <a href="/" class="nav-logo">
+        <img src="Images/Logo/SVGs/L_White.svg" alt="Ovasys" class="nav-logo-img" />
+      </a>
+      <div class="nav-links">
+        <a href="/"             class="nav-link">Home</a>
+        <a href="websites.html" class="nav-link active">Websites</a>
+        <a href="motion.html"   class="nav-link">Motion</a>
+        <a href="blog.html"     class="nav-link">Blog</a>
+      </div>
+      <a href="index.html#apply" class="nav-apply">Apply for an event slot</a>
+    </div>
+  </nav>
+
+
+  <!-- ─── HERO ─────────────────────────────────────────────── -->
+  <div class="page-hero fi">
+    <div class="page-eyebrow"><span class="label">Websites</span></div>
+    <h1 class="page-headline">
+      Tell us where you are.<br>
+      We'll tell you what it takes<br>
+      <span class="hl-accent">and what it costs.</span>
+    </h1>
+    <p class="page-sub">
+      No website, or a Framer site you've outgrown? Answer a few quick questions and get a recommended path, a price range and a timeline.
+    </p>
+    <div class="page-btns">
+      <a href="#quote" class="btn-hero-primary">Start the 3-minute quote</a>
+      <a href="consultation.html" class="btn-hero-secondary">Book a free consultation</a>
+    </div>
+  </div>
+
+
+  <!-- ─── TWO PATHS ─────────────────────────────────────────── -->
+  <section class="sec-section">
+    <div class="sec-inner">
+      <p class="sec-eyebrow fi">Two paths</p>
+      <h2 class="sec-title fi">We work best with two kinds of project.</h2>
+      <div class="path-cards">
+
+        <div class="path-card fi">
+          <div class="path-card-num">01</div>
+          <h3 class="path-card-title">Website Migration</h3>
+          <p class="path-card-desc">
+            You have a Framer site (or another builder) that you've outgrown. We move it to custom code — keeping your design, content and SEO — so you own everything.
+          </p>
+          <div class="path-card-features">
+            <span class="path-feature">Framer to custom HTML/CSS/JS</span>
+            <span class="path-feature">Design and content preserved</span>
+            <span class="path-feature">SEO signals carried across</span>
+            <span class="path-feature">You own all the code</span>
+          </div>
+        </div>
+
+        <div class="path-card fi">
+          <div class="path-card-num">02</div>
+          <h3 class="path-card-title">Custom Website</h3>
+          <p class="path-card-desc">
+            You need a website built from scratch. We handle strategy, design and development — scoped and priced upfront before anything starts.
+          </p>
+          <div class="path-card-features">
+            <span class="path-feature">Strategy and audience mapping</span>
+            <span class="path-feature">Full design from your brand</span>
+            <span class="path-feature">Development and launch</span>
+            <span class="path-feature">Handover with documentation</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── PROCESS ───────────────────────────────────────────── -->
+  <section class="sec-section">
+    <div class="sec-inner">
+      <p class="sec-eyebrow fi">How it works</p>
+      <h2 class="sec-title fi">From quote to launch.</h2>
+      <div class="process-steps-5">
+
+        <div class="step-card fi">
+          <span class="step-num">01</span>
+          <span class="step-title">Quote &amp; scope</span>
+        </div>
+
+        <div class="step-card fi">
+          <span class="step-num">02</span>
+          <span class="step-title">Discovery call</span>
+        </div>
+
+        <div class="step-card fi">
+          <span class="step-num">03</span>
+          <span class="step-title">Design</span>
+        </div>
+
+        <div class="step-card fi">
+          <span class="step-num">04</span>
+          <span class="step-title">Build</span>
+        </div>
+
+        <div class="step-card fi">
+          <span class="step-num">05</span>
+          <span class="step-title">Launch &amp; handover</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── QUOTE TOOL ────────────────────────────────────────── -->
+  <section class="sec-section" id="quote">
+    <div class="sec-inner">
+      <p class="sec-eyebrow fi">Get your quote</p>
+      <h2 class="sec-title fi">Know exactly what you're getting<br>before you commit.</h2>
+
+      <div class="quote-tool fi">
+
+        <div class="quote-tool-head">
+          <span class="quote-tool-title">3-minute website quote</span>
+          <span class="quote-progress" id="quote-progress-text">1 of 8</span>
+        </div>
+
+        <div class="quote-progress-bar">
+          <div class="quote-progress-fill" id="quote-progress-fill" style="width:12.5%"></div>
+        </div>
+
+        <div class="quote-body">
+
+          <!-- Step 1 -->
+          <div class="quote-step active" data-step="1">
+            <p class="quote-q">What's your current situation?</p>
+            <div class="quote-options">
+              <button class="quote-option" data-key="situation" data-val="no-site">I don't have a website yet</button>
+              <button class="quote-option" data-key="situation" data-val="framer">I have a Framer site I've outgrown</button>
+              <button class="quote-option" data-key="situation" data-val="builder">I have a builder site (Wix, Squarespace, etc.)</button>
+              <button class="quote-option" data-key="situation" data-val="existing-custom">I have a custom site I want to redesign</button>
+            </div>
+            <div class="quote-nav">
+              <button class="quote-back" id="q-back" disabled>← Back</button>
+              <button class="btn-hero-primary" id="q-next" style="width:auto; padding:12px 28px;">Next →</button>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="quote-step" data-step="2">
+            <p class="quote-q">What type of website do you need?</p>
+            <div class="quote-options">
+              <button class="quote-option" data-key="type" data-val="business">Business or portfolio</button>
+              <button class="quote-option" data-key="type" data-val="ecommerce">E-commerce</button>
+              <button class="quote-option" data-key="type" data-val="saas">SaaS or product</button>
+              <button class="quote-option" data-key="type" data-val="blog">Blog or editorial</button>
+            </div>
+            <div class="quote-nav">
+              <button class="quote-back">← Back</button>
+              <button class="btn-hero-primary" id="q-next-2" style="width:auto; padding:12px 28px;">Next →</button>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="quote-step" data-step="3">
+            <p class="quote-q">Roughly how many pages?</p>
+            <div class="quote-options">
+              <button class="quote-option" data-key="pages" data-val="1-5">1 – 5 pages</button>
+              <button class="quote-option" data-key="pages" data-val="6-15">6 – 15 pages</button>
+              <button class="quote-option" data-key="pages" data-val="16-30">16 – 30 pages</button>
+              <button class="quote-option" data-key="pages" data-val="30+">More than 30</button>
+            </div>
+            <div class="quote-nav">
+              <button class="quote-back">← Back</button>
+              <button class="btn-hero-primary" style="width:auto; padding:12px 28px;">Next →</button>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="quote-step" data-step="4">
+            <p class="quote-q">What do you need on the design side?</p>
+            <div class="quote-options">
+              <button class="quote-option" data-key="design" data-val="scratch">Completely fresh — start from zero</button>
+              <button class="quote-option" data-key="design" data-val="adapt">Adapt an existing brand</button>
+              <button class="quote-option" data-key="design" data-val="dev-only">Design already done — just development</button>
+              <button class="quote-option" data-key="design" data-val="unsure">Not sure yet</button>
+            </div>
+            <div class="quote-nav">
+              <button class="quote-back">← Back</button>
+              <button class="btn-hero-primary" style="width:auto; padding:12px 28px;">Next →</button>
+            </div>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="quote-step" data-step="5">
+            <p class="quote-q">Any integrations or special features?</p>
+            <div class="quote-options">
+              <button class="quote-option" data-key="integrations" data-val="none">No — just a clean, fast static site</button>
+              <button class="quote-option" data-key="integrations" data-val="payment">Payment processing</button>
+              <button class="quote-option" data-key="integrations" data-val="cms">CMS for content updates</button>
+              <button class="quote-option" data-key="integrations" data-val="complex">Booking, API or custom integrations</button>
+            </div>
+            <div class="quote-nav">
+              <button class="quote-back">← Back</button>
+              <button class="btn-hero-primary" style="width:auto; padding:12px 28px;">Next →</button>
+            </div>
+          </div>
+
+          <!-- Step 6 -->
+          <div class="quote-step" data-step="6">
+            <p class="quote-q">What's your timeline?</p>
+            <div class="quote-options">
+              <button class="quote-option" data-key="timeline" data-val="1-2m">1 – 2 months</button>
+              <button class="quote-option" data-key="timeline" data-val="3-4m">3 – 4 months</button>
+              <button class="quote-option" data-key="timeline" data-val="5m+">5 months or more</button>
+              <button class="quote-option" data-key="timeline" data-val="flexible">Flexible — no hard deadline</button>
+            </div>
+            <div class="quote-nav">
+              <button class="quote-back">← Back</button>
+              <button class="btn-hero-primary" style="width:auto; padding:12px 28px;">Next →</button>
+            </div>
+          </div>
+
+          <!-- Step 7 -->
+          <div class="quote-step" data-step="7">
+            <p class="quote-q">What's your budget range?</p>
+            <div class="quote-options">
+              <button class="quote-option" data-key="budget" data-val="under-500k">Under ₦500k</button>
+              <button class="quote-option" data-key="budget" data-val="500k-1.5m">₦500k – ₦1.5M</button>
+              <button class="quote-option" data-key="budget" data-val="1.5m-3m">₦1.5M – ₦3M</button>
+              <button class="quote-option" data-key="budget" data-val="3m+">₦3M+</button>
+            </div>
+            <div class="quote-nav">
+              <button class="quote-back">← Back</button>
+              <button class="btn-hero-primary" style="width:auto; padding:12px 28px;">Next →</button>
+            </div>
+          </div>
+
+          <!-- Step 8 -->
+          <div class="quote-step" data-step="8">
+            <p class="quote-q">Are you planning an event in the next 6 months?</p>
+            <div class="quote-options" style="grid-template-columns: 1fr 1fr; max-width: 400px;">
+              <button class="quote-option" data-key="event" data-val="yes">Yes</button>
+              <button class="quote-option" data-key="event" data-val="no">No</button>
+            </div>
+            <div class="quote-nav">
+              <button class="quote-back">← Back</button>
+              <button class="btn-hero-primary" id="q-see-result" style="width:auto; padding:12px 28px;">See my result →</button>
+            </div>
+          </div>
+
+          <!-- Result screen -->
+          <div class="quote-result" id="quote-result">
+            <div class="quote-result-path" id="result-path">Custom Website</div>
+            <h3 class="quote-result-heading" id="result-heading">Here's your recommended path.</h3>
+            <div class="quote-result-grid">
+              <div class="quote-result-item">
+                <span class="quote-result-label">Recommended</span>
+                <span class="quote-result-value" id="result-type">Custom Website</span>
+              </div>
+              <div class="quote-result-item">
+                <span class="quote-result-label">Price range</span>
+                <span class="quote-result-value" id="result-price">₦1.5M – ₦3M</span>
+              </div>
+              <div class="quote-result-item">
+                <span class="quote-result-label">Typical timeline</span>
+                <span class="quote-result-value" id="result-timeline">8 – 12 weeks</span>
+              </div>
+            </div>
+            <div class="quote-result-bek" id="result-bek" style="display:none">
+              Planning an event too? Our <a href="index.html#apply">Business Event Kit</a> handles the promo motion graphic and registration portal — built on the same story as your site.
+            </div>
+            <div class="page-btns">
+              <a href="consultation.html" class="btn-hero-primary">Book a free consultation</a>
+              <button class="btn-hero-secondary" id="q-restart" style="cursor:pointer">Start over</button>
+            </div>
+          </div>
+
+        </div><!-- end .quote-body -->
+      </div><!-- end .quote-tool -->
+
+    </div>
+  </section>
+
+
+  <!-- ─── PROOF ─────────────────────────────────────────────── -->
+  <section class="sec-section">
+    <div class="sec-inner">
+      <p class="sec-eyebrow fi">Proof</p>
+      <h2 class="sec-title fi">Work that moved the needle.</h2>
+      <div class="proof-cards">
+
+        <div class="proof-card fi">
+          <p class="proof-card-eyebrow">Phonepreneur</p>
+          <h3 class="proof-card-title">From Instagram DMs to self-service purchases</h3>
+          <p class="proof-card-result">Sales fully automated</p>
+          <p class="proof-card-desc">
+            Phonepreneur was selling via Instagram DMs — no website, no checkout, constant back-and-forth. We built a product site with self-service purchasing so customers could buy without waiting on a reply.
+          </p>
+        </div>
+
+        <div class="proof-card fi">
+          <p class="proof-card-eyebrow">Kelliworks</p>
+          <h3 class="proof-card-title">10 hours of admin a week down to 1</h3>
+          <p class="proof-card-result">10x admin reduction</p>
+          <p class="proof-card-desc">
+            Kelliworks was drowning in enquiry management. A focused website with clear service pages and an intake flow reduced their admin from 10 hours a week to under one.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Testimonial placeholder -->
+      <div class="testimonial-block fi" style="margin-top: 32px;">
+        <p class="testimonial-quote">"[Client testimonial — to be added after the first website project completes.]"</p>
+        <p class="testimonial-attr">Website client · [placeholder]</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── BUNDLE ────────────────────────────────────────────── -->
+  <section class="sec-section">
+    <div class="sec-inner">
+      <div class="bundle-block fi">
+        <div>
+          <p class="bundle-eyebrow">Bundle</p>
+          <h3 class="bundle-title">Website + Storyboard</h3>
+          <p class="bundle-desc">
+            One team for your website and your video storyboard, so both tell the same story. Brands that need a site and a product or explainer video planned together.
+          </p>
+        </div>
+        <div class="page-btns" style="flex-direction: column; align-items: flex-start;">
+          <a href="consultation.html" class="btn-hero-primary">Talk to us</a>
+          <a href="motion.html" class="btn-hero-secondary" style="font-size: var(--text-sm); padding: 10px 20px;">See Motion →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── CAPACITY ──────────────────────────────────────────── -->
+  <section class="sec-section">
+    <div class="sec-inner">
+      <div class="capacity-note fi">
+        <div class="capacity-dot"></div>
+        <p class="capacity-text">We start <strong>3 website projects per month.</strong> Next start date: <strong>[date]</strong></p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── FAQ ──────────────────────────────────────────────── -->
+  <section class="sec-section">
+    <div class="sec-inner">
+      <p class="sec-eyebrow fi">FAQ</p>
+      <h2 class="sec-title fi" style="margin-bottom: var(--space-10);">Common questions.</h2>
+
+      <div class="faq-list fi">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Why move from Framer to custom code?</button>
+          <div class="faq-a" role="region">
+            <div class="faq-a-inner">
+              <div class="faq-a-content">
+                Framer is a great starting point, but you're locked into their platform, their pricing, and their performance limits. Custom code means you own the files, there are no ongoing tool fees, and you can extend it in any direction — forms, integrations, animations — without constraints.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Will I lose my SEO if I migrate?</button>
+          <div class="faq-a" role="region">
+            <div class="faq-a-inner">
+              <div class="faq-a-content">
+                No. We carry your existing URLs, meta tags, structured data and content across to the new build. We also set up 301 redirects for any URLs that change, so search engines follow the trail. Done properly, a migration preserves — and usually improves — your ranking signals.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Do I own the code when it's done?</button>
+          <div class="faq-a" role="region">
+            <div class="faq-a-inner">
+              <div class="faq-a-content">
+                Yes, fully. We hand over all source files at the end of the project. You can host it wherever you like, hand it to your own developer to maintain, or bring it back to us for future work. No lock-in.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">What if I'm not ready to commit yet?</button>
+          <div class="faq-a" role="region">
+            <div class="faq-a-inner">
+              <div class="faq-a-content">
+                That's fine — book a free consultation. We'll talk through where you are, what you need, and whether it's the right time. No pitch, no pressure. If it makes sense to work together, we'll scope it out. If not, you'll leave with a clearer picture either way.
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── FINAL CTA ─────────────────────────────────────────── -->
+  <section class="sec-section" id="close-websites">
+    <div class="sec-inner">
+      <h2 class="close-headline fi">Know exactly what you're getting<br>before you commit.</h2>
+      <div class="close-btns fi">
+        <a href="#quote" class="btn-hero-primary">Get your website quote</a>
+        <a href="consultation.html" class="btn-hero-secondary">Book a free consultation</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ─── FOOTER ───────────────────────────────────────────── -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <p class="footer-headline">Ovasys.</p>
+        <img src="Images/Logo/SVGs/I_White.svg" alt="" class="footer-logomark" aria-hidden="true" />
+      </div>
+      <div>
+        <div class="footer-nav-row">
+          <a href="/"             class="footer-nav-link">Home</a>
+          <a href="websites.html" class="footer-nav-link">Websites</a>
+          <a href="motion.html"   class="footer-nav-link">Motion</a>
+          <a href="blog.html"     class="footer-nav-link">Blog</a>
+          <span class="footer-nav-link footer-nav-link--coming">Business tools: coming soon</span>
+        </div>
+        <div class="footer-bottom-bar">
+          <a href="mailto:hello@ovasys.co" class="footer-email">hello@ovasys.co</a>
+          <div class="footer-legal">
+            <a href="#">Terms</a>
+            <a href="#">Privacy</a>
+          </div>
+          <p class="footer-copy">&#169; 2026 Ovasys</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ─── SCRIPTS ──────────────────────────────────────────── -->
+  <script>
+    // ── Scroll fade-in ──────────────────────────────────────
+    var fiObs = new IntersectionObserver(function(entries) {
+      entries.forEach(function(e) {
+        if (e.isIntersecting) { e.target.classList.add('on'); fiObs.unobserve(e.target); }
+      });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.fi').forEach(function(el) { fiObs.observe(el); });
+
+    // ── FAQ accordion ───────────────────────────────────────
+    document.querySelectorAll('.faq-q').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var item = btn.closest('.faq-item');
+        var isOpen = item.classList.toggle('open');
+        btn.setAttribute('aria-expanded', isOpen);
+      });
+    });
+
+    // ── Quote tool ──────────────────────────────────────────
+    var currentStep = 1;
+    var totalSteps  = 8;
+    var answers     = {};
+
+    function getStepEl(n) { return document.querySelector('.quote-step[data-step="' + n + '"]'); }
+
+    function showStep(n) {
+      document.querySelectorAll('.quote-step').forEach(function(s) { s.classList.remove('active'); });
+      document.getElementById('quote-result').classList.remove('active');
+      var el = getStepEl(n);
+      if (el) {
+        el.classList.add('active');
+        currentStep = n;
+        updateProgress();
+      }
+    }
+
+    function updateProgress() {
+      var pct = (currentStep / totalSteps) * 100;
+      document.getElementById('quote-progress-fill').style.width = pct + '%';
+      document.getElementById('quote-progress-text').textContent = currentStep + ' of ' + totalSteps;
+    }
+
+    function advanceStep() {
+      if (currentStep < totalSteps) showStep(currentStep + 1);
+    }
+
+    function retreatStep() {
+      if (currentStep > 1) showStep(currentStep - 1);
+    }
+
+    // Option selection — clicking an option advances automatically
+    document.querySelectorAll('.quote-option').forEach(function(opt) {
+      opt.addEventListener('click', function() {
+        var step = opt.closest('.quote-step');
+        step.querySelectorAll('.quote-option').forEach(function(o) { o.classList.remove('selected'); });
+        opt.classList.add('selected');
+        var key = opt.getAttribute('data-key');
+        var val = opt.getAttribute('data-val');
+        if (key) answers[key] = val;
+        // auto-advance after a short delay so the selection is visible
+        setTimeout(function() {
+          if (currentStep < totalSteps) advanceStep();
+        }, 180);
+      });
+    });
+
+    // Back buttons
+    document.querySelectorAll('.quote-back').forEach(function(btn) {
+      btn.addEventListener('click', retreatStep);
+    });
+
+    // "See my result"
+    var seeResult = document.getElementById('q-see-result');
+    if (seeResult) {
+      seeResult.addEventListener('click', showResult);
+    }
+
+    function showResult() {
+      // Determine path
+      var isMigration = answers['situation'] === 'framer' || answers['situation'] === 'builder';
+      var path   = isMigration ? 'Website Migration' : 'Custom Website';
+      var budget = answers['budget'] || 'tbd';
+      var pages  = answers['pages'] || '1-5';
+
+      // Price range heuristic
+      var priceMap = {
+        'under-500k': '₦300k – ₦500k',
+        '500k-1.5m' : '₦500k – ₦1.5M',
+        '1.5m-3m'   : '₦1.5M – ₦3M',
+        '3m+'        : '₦3M+'
+      };
+
+      // Timeline heuristic
+      var timeMap = {
+        '1-5'  : '4 – 6 weeks',
+        '6-15' : '6 – 10 weeks',
+        '16-30': '10 – 16 weeks',
+        '30+'  : '16+ weeks'
+      };
+
+      var priceDisplay    = priceMap[budget]    || 'Shared after scoping call';
+      var timelineDisplay = timeMap[pages]      || '6 – 10 weeks';
+
+      document.getElementById('result-path').textContent    = path;
+      document.getElementById('result-heading').textContent = 'Your recommended path.';
+      document.getElementById('result-type').textContent    = path;
+      document.getElementById('result-price').textContent   = priceDisplay;
+      document.getElementById('result-timeline').textContent= timelineDisplay;
+
+      var bekEl = document.getElementById('result-bek');
+      if (answers['event'] === 'yes') {
+        bekEl.style.display = 'block';
+      } else {
+        bekEl.style.display = 'none';
+      }
+
+      document.querySelectorAll('.quote-step').forEach(function(s) { s.classList.remove('active'); });
+      document.getElementById('quote-result').classList.add('active');
+      document.getElementById('quote-progress-fill').style.width = '100%';
+      document.getElementById('quote-progress-text').textContent = 'Done';
+    }
+
+    // Restart
+    document.getElementById('q-restart').addEventListener('click', function() {
+      answers = {};
+      document.querySelectorAll('.quote-option').forEach(function(o) { o.classList.remove('selected'); });
+      showStep(1);
+    });
+  </script>
+
+</body>
+</html>
